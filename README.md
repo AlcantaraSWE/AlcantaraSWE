@@ -1,16 +1,25 @@
-## Hi there 👋
+# Olá, eu sou o Iago Alcântara! 👋
 
-<!--
-**AlcantaraSWE/AlcantaraSWE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Software** na Universidade Católica do Salvador (UCSal), focado em desenvolvimento de software e resolução de problemas através da programação.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologias e Ferramentas
+- **Linguagens:** Java, HTML5, CSS3
+- **Conceitos:** Programação Orientada a Objetos (POO), Lógica de Programação, Estruturas de Dados
+- **Ferramentas & Metodologias:** Git, GitHub, Eclipse/STS, Metodologias Ágeis (Scrum)
+
+---
+
+### 🚀 O que estou a desenvolver?
+- Projetos académicos focados em aplicação prática de Java.
+- Exercícios de lógica, algoritmos e estruturas de dados.
+- Estudos e simulações de desenvolvimento de software em equipa.
+
+---
+
+### 📫 Onde me encontrar:
+- **LinkedIn:** [linkedin.com/in/alcantaraswe/](https://www.linkedin.com/in/alcantaraswe/)
+- **E-mail:** [iagoalcantara3@gmail.com](mailto:iagoalcantara3@gmail.com)
+
+---
