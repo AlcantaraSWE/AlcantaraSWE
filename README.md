@@ -20,6 +20,6 @@ Estudante de **Engenharia de Software** na Universidade Católica do Salvador (U
 
 ### 📫 Onde me encontrar:
 - **LinkedIn:** [linkedin.com/in/alcantaraswe/](https://www.linkedin.com/in/alcantaraswe/)
-- **E-mail:** [iagoalcantara3@gmail.com](mailto:iagoalcantara3@gmail.com)
+- **E-mail:** iagoalcantara3@gmail.com
 
 ---
