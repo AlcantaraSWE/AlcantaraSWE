@@ -6,8 +6,8 @@ Estudante de **Engenharia de Software** na Universidade Católica do Salvador (U
 
 ### 🛠️ Tecnologias e Ferramentas
 - **Linguagens:** Java, HTML5, CSS3
-- **Conceitos:** Programação Orientada a Objetos (POO), Lógica de Programação, Estruturas de Dados
-- **Ferramentas & Metodologias:** Git, GitHub, Eclipse/STS, Metodologias Ágeis (Scrum)
+- **Conceitos:** Lógica de Programação, Estruturas de Dados
+- **Ferramentas & Metodologias:** Git, GitHub, IntelliJ IDEA, Eclipse, Metodologias Ágeis (Scrum)
 
 ---
 
